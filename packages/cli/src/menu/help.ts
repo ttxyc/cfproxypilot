@@ -57,5 +57,5 @@ export async function menuHelp(): Promise<void> {
   }
 
   rule()
-  process.stdout.write(`${c.gray('文档')} https://github.com/xmwengxing/CFPilot\n`)
+  process.stdout.write(`${c.gray('文档')} https://github.com/ttxyc/cfproxypilot\n`)
 }

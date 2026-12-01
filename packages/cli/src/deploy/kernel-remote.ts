@@ -64,7 +64,7 @@ export const DATA_ASSET_NAME = 'cfpilot-kernel-dataplane.js'
 export const CHECKSUMS_ASSET_NAME = 'cfpilot-kernel-SHA256SUMS'
 
 /** GitHub 仓库。 */
-const REPO = 'xmwengxing/CFPilot'
+const REPO = 'ttxyc/cfproxypilot'
 
 /** GitHub Releases API（可被环境变量覆盖，测试用）。 */
 const RELEASES_API =
@@ -252,7 +252,7 @@ async function fetchReleasesWithFallback(timeoutMs: number): Promise<GitHubRelea
       const response = await fetch(source.url, {
         headers: {
           Accept: 'application/vnd.github+json',
-          'User-Agent': 'CFPilot-CLI',
+          'User-Agent': 'cfproxypilot-CLI',
         },
         signal: AbortSignal.timeout(timeoutMs),
       })
@@ -347,7 +347,7 @@ async function downloadAsset(
   for (const source of sources) {
     try {
       const response = await fetch(source.url, {
-        headers: { 'User-Agent': 'CFPilot-CLI' },
+        headers: { 'User-Agent': 'cfproxypilot-CLI' },
         signal: AbortSignal.timeout(timeoutMs),
       })
       if (!response.ok) {

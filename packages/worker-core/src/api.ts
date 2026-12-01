@@ -486,7 +486,7 @@ export async function handleApi(
     let checkError = ''
     try {
       const res = await fetch(
-        'https://github.com/xmwengxing/CFPilot/releases/download/kernel-latest/cfpilot-kernel-VERSION',
+        'https://github.com/ttxyc/cfproxypilot/releases/download/kernel-latest/cfpilot-kernel-VERSION',
         { signal: AbortSignal.timeout(6000) }
       )
       const manifest = (await res.json()) as { seq?: number; build?: string }
@@ -503,8 +503,8 @@ export async function handleApi(
       latestBuild,
       hasUpdate,
       error: checkError,
-      assetBase: 'https://github.com/xmwengxing/CFPilot/releases/download/kernel-latest',
-      toolRelease: 'https://github.com/xmwengxing/CFPilot/releases/latest',
+      assetBase: 'https://github.com/ttxyc/cfproxypilot/releases/download/kernel-latest',
+      toolRelease: 'https://github.com/ttxyc/cfproxypilot/releases/latest',
     }
     if (checkError === '') kernelCheckCache = { at: Date.now(), body }
     return json(body)

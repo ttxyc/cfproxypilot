@@ -42,8 +42,8 @@ import (
 
 // RepoOwner / RepoName 是 GitHub 仓库坐标。
 const (
-	RepoOwner = "xmwengxing"
-	RepoName  = "CFPilot"
+	RepoOwner = "ttxyc"
+	RepoName  = "cfproxypilot"
 )
 
 // ReleasesWebBase 是 github.com 上的发行版页基址（免 API 通道用）。

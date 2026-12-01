@@ -75,8 +75,8 @@ export const MIRRORS: Mirror[] = [
  *
  * 两端必须一致（改了要同步 Go 版）。
  */
-export const GITHUB_OWNER = 'xmwengxing'
-export const GITHUB_REPO = 'CFPilot'
+export const GITHUB_OWNER = 'ttxyc'
+export const GITHUB_REPO = 'cfproxypilot'
 
 /** Releases API 基址。 */
 export const RELEASES_API = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/releases`

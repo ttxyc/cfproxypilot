@@ -39,7 +39,7 @@ import (
 )
 
 // Repo 是 GitHub 仓库。
-const Repo = "xmwengxing/CFPilot"
+const Repo = "ttxyc/cfproxypilot"
 
 // APIBase 是 GitHub Releases API（测试可覆盖）。
 //

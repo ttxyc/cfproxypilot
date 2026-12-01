@@ -38,7 +38,7 @@ Cloudflare Pages 代理部署与优选工具
   ${NAME} test --host x --ip 104.16.1.1     # 只测一个 IP
   ${NAME} scan --host x --panel y --panel-password z   # 优选并回填
 
-文档: https://github.com/xmwengxing/CFPilot
+文档: https://github.com/ttxyc/cfproxypilot
 `
 
 async function main(): Promise<void> {

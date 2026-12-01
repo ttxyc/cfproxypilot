@@ -240,10 +240,10 @@ describe('fetchRemoteKernelInfo', () => {
     expect(info).not.toBeNull()
     // 下载地址一律官方构造，绝不取镜像响应里的 URL
     expect(info!.controlUrl).toBe(
-      'https://github.com/xmwengxing/CFPilot/releases/download/v9.9.9/cfpilot-kernel-control.js'
+      'https://github.com/ttxyc/cfproxypilot/releases/download/v9.9.9/cfpilot-kernel-control.js'
     )
     expect(info!.checksumsUrl).toBe(
-      'https://github.com/xmwengxing/CFPilot/releases/download/v9.9.9/cfpilot-kernel-SHA256SUMS'
+      'https://github.com/ttxyc/cfproxypilot/releases/download/v9.9.9/cfpilot-kernel-SHA256SUMS'
     )
     expect(info!.controlUrl).not.toContain('evil.example')
     expect(info!.dataUrl).not.toContain('evil.example')
