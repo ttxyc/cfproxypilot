@@ -1,0 +1,27 @@
+{
+  "name": "cfproxypilot",
+  "version": "0.70.0",
+  "description": "CFPilot —— Cloudflare Pages 代理部署与优选工具（固定反代 IP 版）（交互菜单 + 子命令）",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "bin": {
+    "cfproxypilot": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node ../../scripts/build-edge-relay.mjs && node scripts/sync-asset.mjs && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "node ../../scripts/sync-version.mjs packages/cli && npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  }
+}
